@@ -81,21 +81,21 @@ export default function App() {
   ];
 
   const certificates = [
-    { img: WorldTech, title: "WorldTech", desc: "Global tech seminar on innovation.", rotate: 0 },
-    { img: Algorithms, title: "Algorithms", desc: "Problem solving using structured logic.", rotate: 0 },
+    { img: WorldTech, title: "WorldTech", desc: "Global tech seminar on Cyber Security.", rotate: 0 },
+    { img: Algorithms, title: "Algorithms and Flowchart", desc: "Problem solving using structured logic.", rotate: 0 },
     { img: Testing, title: "Testing Web App", desc: "QA testing and debugging systems.", rotate: 0 },
     { img: Labor, title: "Labor Code", desc: "Workplace laws and regulations.", rotate: 270 },
-    { img: Hands, title: "Python", desc: "Hands-on programming exercises.", rotate: 0 },
+    { img: Hands, title: "Hands-on Python", desc: "Hands-on programming exercises.", rotate: 0 },
     { img: Digital, title: "Digital Literacy", desc: "Advanced digital competency.", rotate: 0 },
   ];
 
   const education = [
-    { title: "Primary Education", school: "Sto. Tomas Elementary (2004 - 2009)", desc: "Basic foundation." },
+    { title: "Primary Education", school: "Sto. Tomas Elementary School (2004 - 2009)", desc: "Basic foundation." },
     { title: "Secondary Education", school: "Sulat National High School (2013 - 2014)", desc: "Secondary level." },
-    { title: "DATACOM – MIT", school: "2014 - 2017", desc: "Multimedia & IT." },
-    { title: "Cavite State University", school: "2017 - 2018", desc: "Information Technology." },
-    { title: "St. Dominic College of Asia", school: "2018 - 2020", desc: "Multimedia Arts." },
-    { title: "ESSU - BSCpE", school: "2022 - 2026", desc: "BS Computer Engineering." },
+    { title: "DATACOM Institute of Computer Technology – MIT Graduate", school: "2014 - 2017", desc: "Multimedia and Information Tectnology." },
+    { title: "Cavite State University - IT", school: "2017 - 2018", desc: "Information Technology." },
+    { title: "St. Dominic College of Asia - MMA", school: "2018 - 2020", desc: "Multimedia Arts." },
+    { title: "Eastern Samar State University - BSCpE", school: "2022 - 2026", desc: "BS Computer Engineering." },
   ];
 
   const contact = {
