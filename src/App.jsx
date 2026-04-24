@@ -9,12 +9,12 @@ import {
 } from "react-icons/fa";
 
 // IMAGES
-import Algorithms from "./assets/certificates/Algorithms.png";
-import WorldTech from "./assets/certificates/WorldTech.png";
-import Labor from "./assets/certificates/Labor.png";
-import Digital from "./assets/certificates/Digital.png";
-import Hands from "./assets/certificates/Hands.png";
-import Testing from "./assets/certificates/Testing.png";
+import Algorithms from "./assets/Certificates/Algorithms.png";
+import WorldTech from "./assets/Certificates/WorldTech.png";
+import Labor from "./assets/Certificates/Labor.png";
+import Digital from "./assets/Certificates/Digital.png";
+import Hands from "./assets/Certificates/Hands.png";
+import Testing from "./assets/Certificates/Testing.png";
 
 // FILES
 import resume from "./assets/resume.pdf";
